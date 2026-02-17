@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texas Hold'em</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Game Canvas -->
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <h1>TEXAS HOLD'EM</h1>
+        <div class="subtitle">A CHILL NIGHT AT THE TABLE</div>
+        <div id="loading-bar-container">
+            <div id="loading-bar"></div>
+        </div>
+        <div id="loading-text">Loading assets...</div>
+    </div>
+
+    <!-- Character Select Screen -->
+    <div id="char-select" style="display:none;">
+        <h2>CHOOSE YOUR CHARACTER</h2>
+        <div id="char-options"></div>
+        <div id="name-input-row">
+            <label for="player-name">Your Name:</label>
+            <input type="text" id="player-name" value="You" maxlength="12" spellcheck="false">
+        </div>
+        <button id="btn-start">DEAL ME IN</button>
+    </div>
+
+    <!-- Betting Controls -->
+    <div id="controls">
+        <button id="btn-fold">Fold</button>
+        <button id="btn-check">Check</button>
+        <button id="btn-call">Call</button>
+        <div id="raise-group">
+            <input type="range" id="raise-slider" min="10" max="1000" value="10">
+            <span id="raise-amount">$10</span>
+            <button id="btn-raise">Raise</button>
+        </div>
+        <button id="btn-allin">All In</button>
+    </div>
+
+    <!-- Skip voice button -->
+    <button id="btn-skip">Skip</button>
+
+    <!-- Audio controls -->
+    <div id="audio-controls">
+        <button id="btn-music" title="Toggle Music">&#9835;</button>
+    </div>
+
+    <!-- Message overlay -->
+    <div id="message"></div>
+
+    <!-- Hand info -->
+    <div id="hand-info"></div>
+
+    <!-- Scripts (order matters) -->
+    <script src="js/config.js"></script>
+    <script src="js/engine.js"></script>
+    <script src="js/poker.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/voices.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
